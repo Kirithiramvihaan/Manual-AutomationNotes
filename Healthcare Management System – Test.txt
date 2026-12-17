@@ -1,0 +1,107 @@
+Healthcare Management System – Test Scenarios
+
+1. Positive Test Scenarios
+Verify patient registration with all valid details.
+Verify patient registration with valid first name and last name.
+Verify patient registration with valid mobile number.
+Verify patient registration with valid email ID.
+Verify patient registration with valid date of birth.
+Verify patient registration by selecting gender.
+Verify patient registration with valid address.
+Verify patient registration with valid blood group.
+Verify patient registration with valid password.
+Verify patient login with valid email and password.
+Verify patient login with registered mobile number and password.
+Verify successful patient logout.
+Verify patient can view profile details.
+ Verify patient can update personal information.
+ Verify patient can update contact details.
+Verify patient can search doctor using doctor name.
+ Verify patient can search doctor by department.
+ Verify patient can search doctor by specialization.
+ Verify patient can view doctor profile details.
+ Verify patient can view available doctors.
+Verify patient can select an available doctor.
+ Verify patient can view available appointment dates.
+ Verify patient can select a future appointment date.
+ Verify patient can view available time slots.
+ Verify patient can select an available time slot.
+Verify patient can book an appointment with valid details.
+ Verify successful appointment confirmation.
+ Verify unique appointment ID generation.
+ Verify appointment details in My Appointments.
+ Verify patient receives appointment confirmation notification.
+ Verify patient can view upcoming appointments.
+ Verify patient can view completed appointments.
+Verify patient can reschedule an existing appointment.
+Verify patient can change appointment date.
+ Verify patient can change appointment time.
+ Verify updated appointment details are displayed.
+Verify patient can cancel an existing appointment.
+ Verify appointment cancellation confirmation.
+ Verify cancelled appointment status.
+ Verify cancelled time slot becomes available again as per business rules.
+Verify patient can view appointment history.
+ Verify patient receives appointment reminder notification.
+ Verify patient can download appointment confirmation.
+ Verify patient can view selected doctor's department and specialization.
+ Verify successful completion of the entire patient registration to appointment booking workflow.
+
+
+
+2. Negative Test Scenarios
+Verify patient registration without entering first name.
+Verify patient registration without entering last name.
+Verify patient registration without entering mobile number.
+Verify patient registration with invalid mobile number.
+Verify patient registration with less than 10 digits.
+Verify patient registration with more than 10 digits.
+Verify patient registration with invalid email format.
+Verify patient registration with duplicate email ID.
+Verify patient registration with already registered mobile number.
+Verify patient registration with future date of birth.
+Verify patient registration without selecting gender.
+Verify patient registration with numbers in name field.
+Verify patient registration with special characters in name field.
+Verify patient registration without entering password.
+Verify patient registration with weak password.
+Verify patient login with invalid email.
+ Verify patient login with incorrect password.
+ Verify patient login without entering email.
+ Verify patient login without entering password.
+Verify patient login using unregistered mobile number.
+Verify patient profile update with invalid mobile number.
+ Verify patient profile update with invalid email.
+ Verify patient profile update without mandatory fields.
+ Verify patient access to another patient's profile.
+Verify doctor search with invalid doctor name.
+ Verify doctor search with unavailable department.
+ Verify doctor search with special characters.
+ Verify doctor search without entering any details.
+Verify search for an inactive doctor.
+Verify appointment booking without selecting a doctor.
+Verify appointment booking without selecting a date.
+Verify appointment booking without selecting a time slot.
+Verify appointment booking with past date.
+Verify appointment booking when doctor is on leave.
+Verify appointment booking on an unavailable day.
+Verify appointment booking for a fully booked date.
+Verify appointment booking with an unavailable time slot.
+Verify booking an already occupied time slot.
+ Verify duplicate appointment booking.
+Verify duplicate booking by double-clicking Confirm button.
+Verify appointment booking without mandatory patient details.
+Verify appointment booking with invalid patient information.
+Verify appointment confirmation when booking fails.
+Verify appointment rescheduling to a past date.
+ Verify appointment rescheduling to an unavailable time slot.
+ Verify appointment rescheduling without selecting a new date.
+ Verify unauthorized rescheduling of another patient's appointment.
+Verify cancellation of an already cancelled appointment.
+Verify cancellation of another patient's appointment.
+Verify cancellation without selecting an appointment.
+Verify cancellation after the allowed cancellation period.
+Verify appointment history using an invalid appointment ID.
+Verify unauthorized access to another patient's appointment history.
+Verify notification delivery with invalid contact details.
+Verify system prevents duplicate appointments during simultaneous booking.
